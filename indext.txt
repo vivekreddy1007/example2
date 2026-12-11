@@ -1,1 +1,2 @@
 Work from branch1
+Work from branch2
